@@ -3,7 +3,7 @@
   "name": "Garrett Stallings",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2026-12-01T22:21:08.650Z",
+  "generatedAt": "2026-12-02T17:44:50.414Z",
   "bio": {
     "Player-ID": "Garrett-Stallings",
     "MLBAM ID": "668831",
@@ -413,6 +413,40 @@
     }
   ],
   "transactions": [
+    {
+      "Transaction ID": "951634",
+      "Date": "2026-12-01",
+      "Effective Date": "2026-12-01",
+      "MLBAM ID": "668831",
+      "Player": "Garrett Stallings",
+      "Position": "",
+      "From Team": "Milwaukee Brewers",
+      "To Team": "Houston Astros",
+      "Level": "MLB",
+      "Type": "Traded",
+      "Description": "Milwaukee Brewers traded RHP Garrett Stallings to Houston Astros for C Luis De Leon.",
+      "Source URL": "https://www.mlb.com/brewers/roster/transactions/2026/12",
+      "Imported At": "12/02/2026 00:46:42",
+      "Player ID": "Garrett-Stallings",
+      "Archived?": ""
+    },
+    {
+      "Transaction ID": "951605",
+      "Date": "2026-12-01",
+      "Effective Date": "2026-12-01",
+      "MLBAM ID": "668831",
+      "Player": "Garrett Stallings",
+      "Position": "",
+      "From Team": "",
+      "To Team": "Milwaukee Brewers",
+      "Level": "MLB",
+      "Type": "Designated for Assignment",
+      "Description": "Milwaukee Brewers designated RHP Garrett Stallings for assignment.",
+      "Source URL": "https://www.mlb.com/brewers/roster/transactions/2026/12",
+      "Imported At": "12/01/2026 23:46:35",
+      "Player ID": "Garrett-Stallings",
+      "Archived?": ""
+    },
     {
       "Transaction ID": "945025",
       "Date": "2026-10-03",
