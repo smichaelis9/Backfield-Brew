@@ -3,7 +3,7 @@
   "name": "Andrick Nava",
   "archived": true,
   "playerType": "Hitter",
-  "generatedAt": "2026-12-02T17:44:50.414Z",
+  "generatedAt": "2026-12-03T19:05:52.057Z",
   "bio": {
     "Player-ID": "Andrick-Nava",
     "MLBAM ID": "682774",
@@ -395,6 +395,40 @@
     }
   ],
   "transactions": [
+    {
+      "Transaction ID": "951764",
+      "Date": "2026-12-01",
+      "Effective Date": "2026-12-01",
+      "MLBAM ID": "682774",
+      "Player": "Andrick Nava",
+      "Position": "",
+      "From Team": "",
+      "To Team": "Nashville Sounds",
+      "Level": "MiLB",
+      "Type": "Signed",
+      "Description": "C Andrick Nava assigned to Nashville Sounds.",
+      "Source URL": "https://www.milb.com/nashville/roster/transactions/milwaukee-brewers/2026-12",
+      "Imported At": "12/02/2026 13:46:32",
+      "Player ID": "Andrick-Nava",
+      "Archived?": "yes"
+    },
+    {
+      "Transaction ID": "951763",
+      "Date": "2026-12-01",
+      "Effective Date": "2026-12-01",
+      "MLBAM ID": "682774",
+      "Player": "Andrick Nava",
+      "Position": "",
+      "From Team": "",
+      "To Team": "Milwaukee Brewers",
+      "Level": "MLB",
+      "Type": "Signed",
+      "Description": "Milwaukee Brewers signed free agent C Andrick Nava to a minor league contract and invited him to spring training.",
+      "Source URL": "https://www.mlb.com/brewers/roster/transactions/2026/12",
+      "Imported At": "12/02/2026 13:46:32",
+      "Player ID": "Andrick-Nava",
+      "Archived?": "yes"
+    },
     {
       "Transaction ID": "948932",
       "Date": "2026-11-02",
