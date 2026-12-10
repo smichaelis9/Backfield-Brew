@@ -3,7 +3,7 @@
   "name": "Anfernny Reyes",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2026-12-09T14:55:58.958Z",
+  "generatedAt": "2026-12-10T05:33:53.109Z",
   "bio": {
     "Player-ID": "Anfernny-Reyes",
     "MLBAM ID": "703102",
@@ -413,6 +413,23 @@
     }
   ],
   "transactions": [
+    {
+      "Transaction ID": "952241",
+      "Date": "2026-12-09",
+      "Effective Date": "2026-12-09",
+      "MLBAM ID": "703102",
+      "Player": "Anfernny Reyes",
+      "Position": "",
+      "From Team": "Milwaukee Brewers",
+      "To Team": "Athletics",
+      "Level": "MLB",
+      "Type": "Rule 5 Draft Minors",
+      "Description": "Athletics purchased contract of LHP Anfernny Reyes  in the Rule 5 Draft, AAA Phase.",
+      "Source URL": "https://www.mlb.com/brewers/roster/transactions/2026/12",
+      "Imported At": "12/09/2026 13:46:35",
+      "Player ID": "Anfernny-Reyes",
+      "Archived?": ""
+    },
     {
       "Transaction ID": "948472",
       "Date": "2026-11-02",
