@@ -1,5 +1,22 @@
 [
   {
+    "Transaction ID": "952503",
+    "Date": "2026-12-11",
+    "Effective Date": "2026-12-11",
+    "MLBAM ID": "806581",
+    "Player": "Nick Merkel",
+    "Position": "",
+    "From Team": "",
+    "To Team": "Biloxi Shuckers",
+    "Level": "MiLB",
+    "Type": "Released",
+    "Description": "Biloxi Shuckers released RHP Nick Merkel.",
+    "Source URL": "https://www.milb.com/nashville/roster/transactions/milwaukee-brewers/2026-12",
+    "Imported At": "12/11/2026 23:46:31",
+    "Player ID": "Nick-Merkel",
+    "Archived?": ""
+  },
+  {
     "Transaction ID": "952351",
     "Date": "2026-12-09",
     "Effective Date": "2026-12-09",
