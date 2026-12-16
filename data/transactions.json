@@ -1,5 +1,39 @@
 [
   {
+    "Transaction ID": "952776",
+    "Date": "2026-12-15",
+    "Effective Date": "2026-12-15",
+    "MLBAM ID": "689520",
+    "Player": "Cody Laweryson",
+    "Position": "",
+    "From Team": "",
+    "To Team": "Milwaukee Brewers",
+    "Level": "MLB",
+    "Type": "Assigned",
+    "Description": "Milwaukee Brewers invited non-roster RHP Cody Laweryson to spring training.",
+    "Source URL": "https://www.mlb.com/brewers/roster/transactions/2026/12",
+    "Imported At": "12/15/2026 17:46:32",
+    "Player ID": "",
+    "Archived?": ""
+  },
+  {
+    "Transaction ID": "952775",
+    "Date": "2026-12-14",
+    "Effective Date": "2026-12-14",
+    "MLBAM ID": "689520",
+    "Player": "Cody Laweryson",
+    "Position": "",
+    "From Team": "",
+    "To Team": "Milwaukee Brewers",
+    "Level": "MLB",
+    "Type": "Signed",
+    "Description": "Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract.",
+    "Source URL": "https://www.mlb.com/brewers/roster/transactions/2026/12",
+    "Imported At": "12/15/2026 17:46:32",
+    "Player ID": "",
+    "Archived?": ""
+  },
+  {
     "Transaction ID": "952702",
     "Date": "2026-12-14",
     "Effective Date": "2026-12-14",
@@ -34,6 +68,23 @@
     "Archived?": ""
   },
   {
+    "Transaction ID": "952778",
+    "Date": "2026-12-11",
+    "Effective Date": "2026-12-11",
+    "MLBAM ID": "680573",
+    "Player": "Simeon Woods Richardson",
+    "Position": "",
+    "From Team": "",
+    "To Team": "Milwaukee Brewers",
+    "Level": "MLB",
+    "Type": "Assigned",
+    "Description": "Milwaukee Brewers invited non-roster RHP Simeon Woods Richardson to spring training.",
+    "Source URL": "https://www.mlb.com/brewers/roster/transactions/2026/12",
+    "Imported At": "12/15/2026 17:46:32",
+    "Player ID": "",
+    "Archived?": ""
+  },
+  {
     "Transaction ID": "952503",
     "Date": "2026-12-11",
     "Effective Date": "2026-12-11",
@@ -48,6 +99,23 @@
     "Source URL": "https://www.milb.com/nashville/roster/transactions/milwaukee-brewers/2026-12",
     "Imported At": "12/11/2026 23:46:31",
     "Player ID": "Nick-Merkel",
+    "Archived?": ""
+  },
+  {
+    "Transaction ID": "952777",
+    "Date": "2026-12-10",
+    "Effective Date": "2026-12-10",
+    "MLBAM ID": "680573",
+    "Player": "Simeon Woods Richardson",
+    "Position": "",
+    "From Team": "",
+    "To Team": "Milwaukee Brewers",
+    "Level": "MLB",
+    "Type": "Signed",
+    "Description": "Milwaukee Brewers signed free agent RHP Simeon Woods Richardson to a minor league contract.",
+    "Source URL": "https://www.mlb.com/brewers/roster/transactions/2026/12",
+    "Imported At": "12/15/2026 17:46:32",
+    "Player ID": "",
     "Archived?": ""
   },
   {
