@@ -3,7 +3,7 @@
   "name": "Miguel Briceno",
   "archived": true,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Miguel-Briceno",
     "MLBAM ID": "691605",
@@ -210,7 +210,7 @@
       "K%": "",
       "BB%": "",
       "SwStr %": "",
-      "Whiff%": "26.1%",
+      "Whiff%": "",
       "Pull %": "",
       "Cent %": "",
       "Oppo %": "",
@@ -224,18 +224,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "691605",
-    "swings": 46,
-    "whiffs": 12,
-    "contacts": 34,
-    "whiffPct": 26.1,
-    "contactPct": 73.9,
-    "games": 8,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Miguel-Briceno",

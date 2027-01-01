@@ -3,7 +3,7 @@
   "name": "Ethan Dorchies",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Ethan-Dorchies",
     "MLBAM ID": "828475",
@@ -231,7 +231,7 @@
       "BB%": "9.50%",
       "K-BB %": "10.10%",
       "SwStr %": "10.30%",
-      "Whiff%": "21.4%",
+      "Whiff%": "23.2%",
       "WHIP": "1.51",
       "BABIP": "0.315",
       "LOB%": "63.7%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "828475",
-    "swings": 926,
-    "whiffs": 198,
-    "contacts": 728,
-    "whiffPct": 21.4,
-    "contactPct": 78.6,
-    "games": 25,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Ethan-Dorchies",

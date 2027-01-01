@@ -3,7 +3,7 @@
   "name": "Jesús Made",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jesus-Made",
     "MLBAM ID": "815908",
@@ -212,7 +212,7 @@
       "K%": "14.3%",
       "BB%": "10.2%",
       "SwStr %": "8.5%",
-      "Whiff%": "18.3%",
+      "Whiff%": "19.2%",
       "Pull %": "39.9%",
       "Cent %": "26.8%",
       "Oppo %": "33.3%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "815908",
-    "swings": 919,
-    "whiffs": 168,
-    "contacts": 751,
-    "whiffPct": 18.3,
-    "contactPct": 81.7,
-    "games": 122,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jesus-Made",

@@ -3,7 +3,7 @@
   "name": "Luke Roupe",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Luke-Roupe",
     "MLBAM ID": "828069",
@@ -231,7 +231,7 @@
       "BB%": "16.80%",
       "K-BB %": "-0.50%",
       "SwStr %": "10.60%",
-      "Whiff%": "17.7%",
+      "Whiff%": "40.0%",
       "WHIP": "2.16",
       "BABIP": "0.379",
       "LOB%": "50.0%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "828069",
-    "swings": 113,
-    "whiffs": 20,
-    "contacts": 93,
-    "whiffPct": 17.7,
-    "contactPct": 82.3,
-    "games": 5,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Luke-Roupe",

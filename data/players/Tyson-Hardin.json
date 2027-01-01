@@ -3,7 +3,7 @@
   "name": "Tyson Hardin",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Tyson-Hardin",
     "MLBAM ID": "824620",
@@ -231,7 +231,7 @@
       "BB%": "7.20%",
       "K-BB %": "19.80%",
       "SwStr %": "11.90%",
-      "Whiff%": "24.7%",
+      "Whiff%": "30.1%",
       "WHIP": "1.37",
       "BABIP": "0.354",
       "LOB%": "58.8%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "824620",
-    "swings": 983,
-    "whiffs": 243,
-    "contacts": 740,
-    "whiffPct": 24.7,
-    "contactPct": 75.3,
-    "games": 26,
-    "levels": [
-      "AA",
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Tyson-Hardin",

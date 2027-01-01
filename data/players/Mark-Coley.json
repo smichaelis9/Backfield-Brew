@@ -3,7 +3,7 @@
   "name": "Mark Coley II",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Mark-Coley",
     "MLBAM ID": "696501",
@@ -212,7 +212,7 @@
       "K%": "33.9%",
       "BB%": "9.9%",
       "SwStr %": "17.9%",
-      "Whiff%": "37.6%",
+      "Whiff%": "37.3%",
       "Pull %": "42.9%",
       "Cent %": "26.9%",
       "Oppo %": "30.1%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "696501",
-    "swings": 551,
-    "whiffs": 207,
-    "contacts": 344,
-    "whiffPct": 37.6,
-    "contactPct": 62.4,
-    "games": 79,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Mark-Coley",

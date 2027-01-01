@@ -3,7 +3,7 @@
   "name": "Blayberg Diaz",
   "archived": true,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Blayberg-Diaz",
     "MLBAM ID": "691600",
@@ -210,7 +210,7 @@
       "K%": "22.9%",
       "BB%": "7.0%",
       "SwStr %": "13.4%",
-      "Whiff%": "23.6%",
+      "Whiff%": "25.6%",
       "Pull %": "38.5%",
       "Cent %": "24.8%",
       "Oppo %": "36.7%",
@@ -224,18 +224,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "691600",
-    "swings": 326,
-    "whiffs": 77,
-    "contacts": 249,
-    "whiffPct": 23.6,
-    "contactPct": 76.4,
-    "games": 46,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Blayberg-Diaz",

@@ -3,7 +3,7 @@
   "name": "Dylan O'Rae",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Dylan-O'Rae",
     "MLBAM ID": "802506",
@@ -212,7 +212,7 @@
       "K%": "18.1%",
       "BB%": "15.8%",
       "SwStr %": "5.4%",
-      "Whiff%": "14.5%",
+      "Whiff%": "16.2%",
       "Pull %": "32.1%",
       "Cent %": "19.7%",
       "Oppo %": "48.2%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "802506",
-    "swings": 654,
-    "whiffs": 95,
-    "contacts": 559,
-    "whiffPct": 14.5,
-    "contactPct": 85.5,
-    "games": 97,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Dylan-O'Rae",

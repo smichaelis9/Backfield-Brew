@@ -3,7 +3,7 @@
   "name": "Carsten Sabathia III",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Carsten-Sabathia",
     "MLBAM ID": "702276",
@@ -212,7 +212,7 @@
       "K%": "27.4%",
       "BB%": "13.1%",
       "SwStr %": "12.6%",
-      "Whiff%": "29.4%",
+      "Whiff%": "",
       "Pull %": "48.0%",
       "Cent %": "24.0%",
       "Oppo %": "28.0%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "702276",
-    "swings": 143,
-    "whiffs": 42,
-    "contacts": 101,
-    "whiffPct": 29.4,
-    "contactPct": 70.6,
-    "games": 21,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Carsten-Sabathia",

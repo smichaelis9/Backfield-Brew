@@ -3,7 +3,7 @@
   "name": "Quinton Low",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Quinton-Low",
     "MLBAM ID": "701703",
@@ -231,7 +231,7 @@
       "BB%": "22.40%",
       "K-BB %": "4.60%",
       "SwStr %": "14.00%",
-      "Whiff%": "35.1%",
+      "Whiff%": "37.5%",
       "WHIP": "2.13",
       "BABIP": "0.378",
       "LOB%": "54.0%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "701703",
-    "swings": 288,
-    "whiffs": 101,
-    "contacts": 187,
-    "whiffPct": 35.1,
-    "contactPct": 64.9,
-    "games": 25,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Quinton-Low",

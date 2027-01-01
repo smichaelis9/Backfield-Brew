@@ -3,7 +3,7 @@
   "name": "Daniel Guilarte",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Daniel-Guilarte",
     "MLBAM ID": "694206",
@@ -212,7 +212,7 @@
       "K%": "30.6%",
       "BB%": "12.1%",
       "SwStr %": "12.0%",
-      "Whiff%": "29.3%",
+      "Whiff%": "42.3%",
       "Pull %": "43.9%",
       "Cent %": "24.2%",
       "Oppo %": "31.8%",
@@ -226,20 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "694206",
-    "swings": 348,
-    "whiffs": 102,
-    "contacts": 246,
-    "whiffPct": 29.3,
-    "contactPct": 70.7,
-    "games": 56,
-    "levels": [
-      "A+",
-      "AA",
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Daniel-Guilarte",

@@ -3,7 +3,7 @@
   "name": "Eric Martinez",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Eric-Martinez",
     "MLBAM ID": "702444",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "702444",
-    "swings": 33,
-    "whiffs": 12,
-    "contacts": 21,
-    "whiffPct": 36.4,
-    "contactPct": 63.6,
-    "games": 6,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Eric-Martinez",

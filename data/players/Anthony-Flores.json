@@ -3,7 +3,7 @@
   "name": "Anthony Flores",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Anthony-Flores",
     "MLBAM ID": "800260",
@@ -231,7 +231,7 @@
       "BB%": "17.50%",
       "K-BB %": "0.40%",
       "SwStr %": "10.00%",
-      "Whiff%": "24.7%",
+      "Whiff%": "26.9%",
       "WHIP": "2.01",
       "BABIP": "0.328",
       "LOB%": "59.9%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "800260",
-    "swings": 376,
-    "whiffs": 93,
-    "contacts": 283,
-    "whiffPct": 24.7,
-    "contactPct": 75.3,
-    "games": 30,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Anthony-Flores",

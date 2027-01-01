@@ -3,7 +3,7 @@
   "name": "Kaleb Bowman",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Kaleb-Bowman",
     "MLBAM ID": "689337",
@@ -231,7 +231,7 @@
       "BB%": "17.00%",
       "K-BB %": "1.60%",
       "SwStr %": "10.70%",
-      "Whiff%": "24.3%",
+      "Whiff%": "27.4%",
       "WHIP": "1.83",
       "BABIP": "0.311",
       "LOB%": "69.4%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "689337",
-    "swings": 474,
-    "whiffs": 115,
-    "contacts": 359,
-    "whiffPct": 24.3,
-    "contactPct": 75.7,
-    "games": 34,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Kaleb-Bowman",

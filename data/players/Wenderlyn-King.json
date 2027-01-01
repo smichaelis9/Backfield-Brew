@@ -3,7 +3,7 @@
   "name": "Wenderlyn King",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Wenderlyn-King",
     "MLBAM ID": "820936",
@@ -231,7 +231,7 @@
       "BB%": "15.30%",
       "K-BB %": "1.70%",
       "SwStr %": "15.20%",
-      "Whiff%": "23.3%",
+      "Whiff%": "36.2%",
       "WHIP": "1.78",
       "BABIP": "0.257",
       "LOB%": "69.0%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "820936",
-    "swings": 60,
-    "whiffs": 14,
-    "contacts": 46,
-    "whiffPct": 23.3,
-    "contactPct": 76.7,
-    "games": 4,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Wenderlyn-King",

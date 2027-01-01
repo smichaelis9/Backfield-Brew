@@ -3,7 +3,7 @@
   "name": "Andrew Healy",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Andrew-Healy",
     "MLBAM ID": "804986",
@@ -231,7 +231,7 @@
       "BB%": "10.20%",
       "K-BB %": "11.40%",
       "SwStr %": "9.90%",
-      "Whiff%": "22.2%",
+      "Whiff%": "26.3%",
       "WHIP": "1.51",
       "BABIP": "0.339",
       "LOB%": "67.4%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "804986",
-    "swings": 590,
-    "whiffs": 131,
-    "contacts": 459,
-    "whiffPct": 22.2,
-    "contactPct": 77.8,
-    "games": 25,
-    "levels": [
-      "A",
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Andrew-Healy",

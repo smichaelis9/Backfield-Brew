@@ -3,7 +3,7 @@
   "name": "Joey Broughton",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Joey-Broughton",
     "MLBAM ID": "820833",
@@ -231,7 +231,7 @@
       "BB%": "15.10%",
       "K-BB %": "6.00%",
       "SwStr %": "8.90%",
-      "Whiff%": "20.8%",
+      "Whiff%": "40.9%",
       "WHIP": "1.80",
       "BABIP": "0.345",
       "LOB%": "63.3%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "820833",
-    "swings": 336,
-    "whiffs": 70,
-    "contacts": 266,
-    "whiffPct": 20.8,
-    "contactPct": 79.2,
-    "games": 15,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Joey-Broughton",

@@ -3,7 +3,7 @@
   "name": "Jacob Hurtubise",
   "archived": true,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jacob-Hurtubise",
     "MLBAM ID": "674441",
@@ -210,7 +210,7 @@
       "K%": "20.8%",
       "BB%": "14.0%",
       "SwStr %": "7.2%",
-      "Whiff%": "17.8%",
+      "Whiff%": "18.5%",
       "Pull %": "43.5%",
       "Cent %": "20.6%",
       "Oppo %": "35.9%",
@@ -224,19 +224,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "674441",
-    "swings": 456,
-    "whiffs": 81,
-    "contacts": 375,
-    "whiffPct": 17.8,
-    "contactPct": 82.2,
-    "games": 80,
-    "levels": [
-      "AA",
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jacob-Hurtubise",

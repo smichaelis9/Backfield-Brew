@@ -3,7 +3,7 @@
   "name": "Braylon Owens",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Braylon-Owens",
     "MLBAM ID": "823182",
@@ -231,7 +231,7 @@
       "BB%": "10.90%",
       "K-BB %": "19.00%",
       "SwStr %": "12.30%",
-      "Whiff%": "26.9%",
+      "Whiff%": "30.7%",
       "WHIP": "1.31",
       "BABIP": "0.324",
       "LOB%": "71.4%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "823182",
-    "swings": 724,
-    "whiffs": 195,
-    "contacts": 529,
-    "whiffPct": 26.9,
-    "contactPct": 73.1,
-    "games": 21,
-    "levels": [
-      "A+",
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Braylon-Owens",

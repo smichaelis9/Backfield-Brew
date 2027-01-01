@@ -3,7 +3,7 @@
   "name": "Manuel Rodriguez",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Manuel-Rodriguez",
     "MLBAM ID": "804973",
@@ -231,7 +231,7 @@
       "BB%": "5.60%",
       "K-BB %": "15.20%",
       "SwStr %": "11.90%",
-      "Whiff%": "23.0%",
+      "Whiff%": "25.2%",
       "WHIP": "1.19",
       "BABIP": "0.259",
       "LOB%": "74.8%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "804973",
-    "swings": 1148,
-    "whiffs": 264,
-    "contacts": 884,
-    "whiffPct": 23,
-    "contactPct": 77,
-    "games": 27,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Manuel-Rodriguez",

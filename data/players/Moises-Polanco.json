@@ -3,7 +3,7 @@
   "name": "Moises Polanco",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Moises-Polanco",
     "MLBAM ID": "821199",
@@ -212,7 +212,7 @@
       "K%": "18.2%",
       "BB%": "15.2%",
       "SwStr %": "11.1%",
-      "Whiff%": "17.2%",
+      "Whiff%": "32.5%",
       "Pull %": "32.1%",
       "Cent %": "15.5%",
       "Oppo %": "52.4%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "821199",
-    "swings": 64,
-    "whiffs": 11,
-    "contacts": 53,
-    "whiffPct": 17.2,
-    "contactPct": 82.8,
-    "games": 9,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Moises-Polanco",

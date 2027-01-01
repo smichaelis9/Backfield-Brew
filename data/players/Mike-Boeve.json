@@ -3,7 +3,7 @@
   "name": "Mike Boeve",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Mike-Boeve",
     "MLBAM ID": "801670",
@@ -212,7 +212,7 @@
       "K%": "19.0%",
       "BB%": "12.7%",
       "SwStr %": "7.9%",
-      "Whiff%": "19.4%",
+      "Whiff%": "22.1%",
       "Pull %": "44.1%",
       "Cent %": "27.1%",
       "Oppo %": "28.8%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "801670",
-    "swings": 842,
-    "whiffs": 163,
-    "contacts": 679,
-    "whiffPct": 19.4,
-    "contactPct": 80.6,
-    "games": 124,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Mike-Boeve",

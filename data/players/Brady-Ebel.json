@@ -3,7 +3,7 @@
   "name": "Brady Ebel",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Brady-Ebel",
     "MLBAM ID": "815816",
@@ -212,7 +212,7 @@
       "K%": "21.2%",
       "BB%": "19.5%",
       "SwStr %": "9.4%",
-      "Whiff%": "23.2%",
+      "Whiff%": "25.0%",
       "Pull %": "47.2%",
       "Cent %": "25.6%",
       "Oppo %": "27.2%",
@@ -226,19 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "815816",
-    "swings": 884,
-    "whiffs": 205,
-    "contacts": 679,
-    "whiffPct": 23.2,
-    "contactPct": 76.8,
-    "games": 115,
-    "levels": [
-      "A",
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Brady-Ebel",

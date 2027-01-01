@@ -3,7 +3,7 @@
   "name": "Drew Rom",
   "archived": true,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Drew-Rom",
     "MLBAM ID": "680723",
@@ -229,7 +229,7 @@
       "BB%": "6.50%",
       "K-BB %": "29.60%",
       "SwStr %": "12.10%",
-      "Whiff%": "26.7%",
+      "Whiff%": "28.8%",
       "WHIP": "1.10",
       "BABIP": "0.355",
       "LOB%": "75.1%",
@@ -241,18 +241,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "680723",
-    "swings": 333,
-    "whiffs": 89,
-    "contacts": 244,
-    "whiffPct": 26.7,
-    "contactPct": 73.3,
-    "games": 31,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Drew-Rom",

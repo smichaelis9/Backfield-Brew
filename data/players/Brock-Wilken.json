@@ -3,7 +3,7 @@
   "name": "Brock Wilken",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Brock-Wilken",
     "MLBAM ID": "694385",
@@ -212,7 +212,7 @@
       "K%": "28.0%",
       "BB%": "14.9%",
       "SwStr %": "9.6%",
-      "Whiff%": "25.2%",
+      "Whiff%": "24.8%",
       "Pull %": "48.2%",
       "Cent %": "24.1%",
       "Oppo %": "27.7%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "694385",
-    "swings": 857,
-    "whiffs": 216,
-    "contacts": 641,
-    "whiffPct": 25.2,
-    "contactPct": 74.8,
-    "games": 129,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Brock-Wilken",

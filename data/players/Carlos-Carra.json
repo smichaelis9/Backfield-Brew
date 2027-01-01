@@ -3,7 +3,7 @@
   "name": "Carlos Carra",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Carlos-Carra",
     "MLBAM ID": "820902",
@@ -231,7 +231,7 @@
       "BB%": "14.40%",
       "K-BB %": "7.50%",
       "SwStr %": "12.20%",
-      "Whiff%": "26.7%",
+      "Whiff%": "31.2%",
       "WHIP": "1.52",
       "BABIP": "0.279",
       "LOB%": "66.2%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "820902",
-    "swings": 771,
-    "whiffs": 206,
-    "contacts": 565,
-    "whiffPct": 26.7,
-    "contactPct": 73.3,
-    "games": 24,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Carlos-Carra",

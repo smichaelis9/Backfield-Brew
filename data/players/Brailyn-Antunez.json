@@ -3,7 +3,7 @@
   "name": "Brailyn Antunez",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Brailyn-Antunez",
     "MLBAM ID": "829073",
@@ -212,7 +212,7 @@
       "K%": "28.9%",
       "BB%": "11.0%",
       "SwStr %": "17.8%",
-      "Whiff%": "30.6%",
+      "Whiff%": "46.1%",
       "Pull %": "40.7%",
       "Cent %": "33.9%",
       "Oppo %": "25.3%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "829073",
-    "swings": 265,
-    "whiffs": 81,
-    "contacts": 184,
-    "whiffPct": 30.6,
-    "contactPct": 69.4,
-    "games": 34,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Brailyn-Antunez",

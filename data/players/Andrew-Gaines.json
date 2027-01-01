@@ -3,7 +3,7 @@
   "name": "Andrew Gaines",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Andrew-Gaines",
     "MLBAM ID": "811669",
@@ -231,7 +231,7 @@
       "BB%": "21.10%",
       "K-BB %": "2.60%",
       "SwStr %": "12.80%",
-      "Whiff%": "31.1%",
+      "Whiff%": "",
       "WHIP": "2.14",
       "BABIP": "0.316",
       "LOB%": "34.2%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "811669",
-    "swings": 61,
-    "whiffs": 19,
-    "contacts": 42,
-    "whiffPct": 31.1,
-    "contactPct": 68.9,
-    "games": 6,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Andrew-Gaines",

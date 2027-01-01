@@ -3,7 +3,7 @@
   "name": "Tate Kuehner",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Tate-Kuehner",
     "MLBAM ID": "804249",
@@ -231,7 +231,7 @@
       "BB%": "11.40%",
       "K-BB %": "10.00%",
       "SwStr %": "11.00%",
-      "Whiff%": "26.1%",
+      "Whiff%": "29.6%",
       "WHIP": "1.46",
       "BABIP": "0.295",
       "LOB%": "68.1%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "804249",
-    "swings": 476,
-    "whiffs": 124,
-    "contacts": 352,
-    "whiffPct": 26.1,
-    "contactPct": 73.9,
-    "games": 15,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Tate-Kuehner",

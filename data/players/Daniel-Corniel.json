@@ -3,7 +3,7 @@
   "name": "Daniel Corniel",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Daniel-Corniel",
     "MLBAM ID": "802192",
@@ -231,7 +231,7 @@
       "BB%": "8.10%",
       "K-BB %": "9.00%",
       "SwStr %": "8.50%",
-      "Whiff%": "18.4%",
+      "Whiff%": "20.4%",
       "WHIP": "1.30",
       "BABIP": "0.287",
       "LOB%": "60.0%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "802192",
-    "swings": 315,
-    "whiffs": 58,
-    "contacts": 257,
-    "whiffPct": 18.4,
-    "contactPct": 81.6,
-    "games": 12,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Daniel-Corniel",

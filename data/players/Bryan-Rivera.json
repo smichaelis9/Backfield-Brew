@@ -3,7 +3,7 @@
   "name": "Bryan Rivera",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Bryan-Rivera",
     "MLBAM ID": "800469",
@@ -231,7 +231,7 @@
       "BB%": "16.00%",
       "K-BB %": "-2.50%",
       "SwStr %": "9.30%",
-      "Whiff%": "21.3%",
+      "Whiff%": "23.4%",
       "WHIP": "2.22",
       "BABIP": "0.346",
       "LOB%": "59.7%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "800469",
-    "swings": 141,
-    "whiffs": 30,
-    "contacts": 111,
-    "whiffPct": 21.3,
-    "contactPct": 78.7,
-    "games": 9,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Bryan-Rivera",

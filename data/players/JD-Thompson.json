@@ -3,7 +3,7 @@
   "name": "J.D. Thompson",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "JD-Thompson",
     "MLBAM ID": "702505",
@@ -231,7 +231,7 @@
       "BB%": "14.20%",
       "K-BB %": "16.50%",
       "SwStr %": "14.20%",
-      "Whiff%": "31.8%",
+      "Whiff%": "34.1%",
       "WHIP": "1.36",
       "BABIP": "0.304",
       "LOB%": "71.3%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "702505",
-    "swings": 447,
-    "whiffs": 142,
-    "contacts": 305,
-    "whiffPct": 31.8,
-    "contactPct": 68.2,
-    "games": 15,
-    "levels": [
-      "A+",
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "JD-Thompson",

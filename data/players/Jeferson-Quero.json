@@ -3,7 +3,7 @@
   "name": "Jeferson Quero",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jeferson-Quero",
     "MLBAM ID": "691620",
@@ -212,7 +212,7 @@
       "K%": "21.2%",
       "BB%": "8.0%",
       "SwStr %": "14.1%",
-      "Whiff%": "27.3%",
+      "Whiff%": "29.4%",
       "Pull %": "49.3%",
       "Cent %": "22.9%",
       "Oppo %": "27.9%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "691620",
-    "swings": 902,
-    "whiffs": 246,
-    "contacts": 656,
-    "whiffPct": 27.3,
-    "contactPct": 72.7,
-    "games": 120,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jeferson-Quero",

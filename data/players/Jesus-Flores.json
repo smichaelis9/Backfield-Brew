@@ -3,7 +3,7 @@
   "name": "Jesus Flores",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jesus-Flores",
     "MLBAM ID": "808222",
@@ -231,7 +231,7 @@
       "BB%": "32.10%",
       "K-BB %": "-21.40%",
       "SwStr %": "8.80%",
-      "Whiff%": "26.5%",
+      "Whiff%": "28.6%",
       "WHIP": "2.79",
       "BABIP": "0.267",
       "LOB%": "78.6%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "808222",
-    "swings": 34,
-    "whiffs": 9,
-    "contacts": 25,
-    "whiffPct": 26.5,
-    "contactPct": 73.5,
-    "games": 5,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jesus-Flores",

@@ -3,7 +3,7 @@
   "name": "Joshua Quezada",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Joshua-Quezada",
     "MLBAM ID": "808350",
@@ -231,7 +231,7 @@
       "BB%": "9.20%",
       "K-BB %": "20.20%",
       "SwStr %": "15.60%",
-      "Whiff%": "31.8%",
+      "Whiff%": "34.5%",
       "WHIP": "1.28",
       "BABIP": "0.322",
       "LOB%": "60.8%",
@@ -243,21 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "808350",
-    "swings": 510,
-    "whiffs": 162,
-    "contacts": 348,
-    "whiffPct": 31.8,
-    "contactPct": 68.2,
-    "games": 39,
-    "levels": [
-      "A",
-      "A+",
-      "AA",
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Joshua-Quezada",

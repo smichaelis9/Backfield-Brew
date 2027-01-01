@@ -3,7 +3,7 @@
   "name": "Frederi Montero",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Frederi-Montero",
     "MLBAM ID": "821149",
@@ -212,7 +212,7 @@
       "K%": "25.8%",
       "BB%": "14.7%",
       "SwStr %": "14.2%",
-      "Whiff%": "30.8%",
+      "Whiff%": "33.6%",
       "Pull %": "44.7%",
       "Cent %": "22.9%",
       "Oppo %": "32.3%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "821149",
-    "swings": 809,
-    "whiffs": 249,
-    "contacts": 560,
-    "whiffPct": 30.8,
-    "contactPct": 69.2,
-    "games": 106,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Frederi-Montero",

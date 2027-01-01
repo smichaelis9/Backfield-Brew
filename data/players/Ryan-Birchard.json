@@ -3,7 +3,7 @@
   "name": "Ryan Birchard",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Ryan-Birchard",
     "MLBAM ID": "804670",
@@ -231,7 +231,7 @@
       "BB%": "24.50%",
       "K-BB %": "10.70%",
       "SwStr %": "13.10%",
-      "Whiff%": "36.1%",
+      "Whiff%": "36.7%",
       "WHIP": "1.72",
       "BABIP": "0.264",
       "LOB%": "72.5%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "804670",
-    "swings": 393,
-    "whiffs": 142,
-    "contacts": 251,
-    "whiffPct": 36.1,
-    "contactPct": 63.9,
-    "games": 34,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Ryan-Birchard",

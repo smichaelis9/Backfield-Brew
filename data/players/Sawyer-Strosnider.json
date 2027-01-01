@@ -3,7 +3,7 @@
   "name": "Sawyer Strosnider",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Sawyer-Strosnider",
     "MLBAM ID": "820831",
@@ -212,7 +212,7 @@
       "K%": "29.1%",
       "BB%": "11.7%",
       "SwStr %": "14.2%",
-      "Whiff%": "33.0%",
+      "Whiff%": "",
       "Pull %": "36.8%",
       "Cent %": "28.1%",
       "Oppo %": "35.1%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "820831",
-    "swings": 185,
-    "whiffs": 61,
-    "contacts": 124,
-    "whiffPct": 33,
-    "contactPct": 67,
-    "games": 22,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Sawyer-Strosnider",

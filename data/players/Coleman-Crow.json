@@ -3,7 +3,7 @@
   "name": "Coleman Crow",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Coleman-Crow",
     "MLBAM ID": "689441",
@@ -231,7 +231,7 @@
       "BB%": "8.00%",
       "K-BB %": "15.30%",
       "SwStr %": "9.70%",
-      "Whiff%": "20.4%",
+      "Whiff%": "25.1%",
       "WHIP": "1.26",
       "BABIP": "0.308",
       "LOB%": "75.6%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "689441",
-    "swings": 789,
-    "whiffs": 161,
-    "contacts": 628,
-    "whiffPct": 20.4,
-    "contactPct": 79.6,
-    "games": 20,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Coleman-Crow",

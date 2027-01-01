@@ -3,7 +3,7 @@
   "name": "Kevin Garcia",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Kevin-Garcia",
     "MLBAM ID": "821237",
@@ -212,7 +212,7 @@
       "K%": "33.6%",
       "BB%": "6.4%",
       "SwStr %": "19.3%",
-      "Whiff%": "36.1%",
+      "Whiff%": "42.6%",
       "Pull %": "47.8%",
       "Cent %": "19.4%",
       "Oppo %": "32.8%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "821237",
-    "swings": 454,
-    "whiffs": 164,
-    "contacts": 290,
-    "whiffPct": 36.1,
-    "contactPct": 63.9,
-    "games": 58,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Kevin-Garcia",

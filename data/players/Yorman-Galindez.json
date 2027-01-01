@@ -3,7 +3,7 @@
   "name": "Yorman Galindez",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Yorman-Galindez",
     "MLBAM ID": "800223",
@@ -231,7 +231,7 @@
       "BB%": "13.50%",
       "K-BB %": "6.40%",
       "SwStr %": "12.70%",
-      "Whiff%": "29.4%",
+      "Whiff%": "37.6%",
       "WHIP": "1.74",
       "BABIP": "0.349",
       "LOB%": "59.7%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "800223",
-    "swings": 517,
-    "whiffs": 152,
-    "contacts": 365,
-    "whiffPct": 29.4,
-    "contactPct": 70.6,
-    "games": 26,
-    "levels": [
-      "A+",
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Yorman-Galindez",

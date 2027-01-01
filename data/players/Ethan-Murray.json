@@ -3,7 +3,7 @@
   "name": "Ethan Murray",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Ethan-Murray",
     "MLBAM ID": "696140",
@@ -212,7 +212,7 @@
       "K%": "23.0%",
       "BB%": "10.1%",
       "SwStr %": "12.6%",
-      "Whiff%": "27.2%",
+      "Whiff%": "31.8%",
       "Pull %": "45.1%",
       "Cent %": "23.1%",
       "Oppo %": "31.7%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "696140",
-    "swings": 705,
-    "whiffs": 192,
-    "contacts": 513,
-    "whiffPct": 27.2,
-    "contactPct": 72.8,
-    "games": 106,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Ethan-Murray",

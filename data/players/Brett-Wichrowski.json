@@ -3,7 +3,7 @@
   "name": "Brett Wichrowski",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Brett-Wichrowski",
     "MLBAM ID": "814489",
@@ -231,7 +231,7 @@
       "BB%": "9.70%",
       "K-BB %": "13.80%",
       "SwStr %": "12.30%",
-      "Whiff%": "27.0%",
+      "Whiff%": "28.9%",
       "WHIP": "1.49",
       "BABIP": "0.309",
       "LOB%": "59.9%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "814489",
-    "swings": 633,
-    "whiffs": 171,
-    "contacts": 462,
-    "whiffPct": 27,
-    "contactPct": 73,
-    "games": 29,
-    "levels": [
-      "AA",
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Brett-Wichrowski",

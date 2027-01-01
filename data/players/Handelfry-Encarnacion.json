@@ -3,7 +3,7 @@
   "name": "Handelfry Encarnacion",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Handelfry-Encarnacion",
     "MLBAM ID": "821136",
@@ -212,7 +212,7 @@
       "K%": "17.7%",
       "BB%": "16.2%",
       "SwStr %": "10.8%",
-      "Whiff%": "23.6%",
+      "Whiff%": "26.7%",
       "Pull %": "52.2%",
       "Cent %": "23.3%",
       "Oppo %": "24.5%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "821136",
-    "swings": 916,
-    "whiffs": 216,
-    "contacts": 700,
-    "whiffPct": 23.6,
-    "contactPct": 76.4,
-    "games": 111,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Handelfry-Encarnacion",

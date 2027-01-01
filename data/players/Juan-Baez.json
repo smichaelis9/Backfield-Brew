@@ -3,7 +3,7 @@
   "name": "Juan Baez",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Juan-Baez",
     "MLBAM ID": "800345",
@@ -212,7 +212,7 @@
       "K%": "18.1%",
       "BB%": "9.1%",
       "SwStr %": "9.1%",
-      "Whiff%": "20.2%",
+      "Whiff%": "22.1%",
       "Pull %": "45.7%",
       "Cent %": "23.3%",
       "Oppo %": "30.9%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "800345",
-    "swings": 519,
-    "whiffs": 105,
-    "contacts": 414,
-    "whiffPct": 20.2,
-    "contactPct": 79.8,
-    "games": 80,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Juan-Baez",

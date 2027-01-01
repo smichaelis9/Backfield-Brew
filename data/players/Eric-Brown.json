@@ -3,7 +3,7 @@
   "name": "Eric Brown Jr.",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Eric-Brown",
     "MLBAM ID": "687521",
@@ -212,7 +212,7 @@
       "K%": "23.9%",
       "BB%": "14.3%",
       "SwStr %": "9.9%",
-      "Whiff%": "24.7%",
+      "Whiff%": "25.9%",
       "Pull %": "50.3%",
       "Cent %": "24.2%",
       "Oppo %": "25.5%",
@@ -226,19 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "687521",
-    "swings": 405,
-    "whiffs": 100,
-    "contacts": 305,
-    "whiffPct": 24.7,
-    "contactPct": 75.3,
-    "games": 68,
-    "levels": [
-      "AA",
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Eric-Brown",

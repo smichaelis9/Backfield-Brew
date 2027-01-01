@@ -3,7 +3,7 @@
   "name": "Will Childers",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Will-Childers",
     "MLBAM ID": "682999",
@@ -231,7 +231,7 @@
       "BB%": "7.70%",
       "K-BB %": "11.80%",
       "SwStr %": "10.40%",
-      "Whiff%": "21.3%",
+      "Whiff%": "25.0%",
       "WHIP": "1.45",
       "BABIP": "0.313",
       "LOB%": "74.2%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "682999",
-    "swings": 329,
-    "whiffs": 70,
-    "contacts": 259,
-    "whiffPct": 21.3,
-    "contactPct": 78.7,
-    "games": 36,
-    "levels": [
-      "AA",
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Will-Childers",

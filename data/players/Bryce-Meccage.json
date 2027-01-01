@@ -3,7 +3,7 @@
   "name": "Bryce Meccage",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Bryce-Meccage",
     "MLBAM ID": "815501",
@@ -231,7 +231,7 @@
       "BB%": "24.70%",
       "K-BB %": "-5.20%",
       "SwStr %": "10.10%",
-      "Whiff%": "27.3%",
+      "Whiff%": "29.8%",
       "WHIP": "1.80",
       "BABIP": "0.220",
       "LOB%": "58.8%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "815501",
-    "swings": 121,
-    "whiffs": 33,
-    "contacts": 88,
-    "whiffPct": 27.3,
-    "contactPct": 72.7,
-    "games": 5,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Bryce-Meccage",

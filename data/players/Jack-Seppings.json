@@ -3,7 +3,7 @@
   "name": "Jack Seppings",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jack-Seppings",
     "MLBAM ID": "808952",
@@ -231,7 +231,7 @@
       "BB%": "6.60%",
       "K-BB %": "10.10%",
       "SwStr %": "11.30%",
-      "Whiff%": "22.4%",
+      "Whiff%": "25.7%",
       "WHIP": "1.18",
       "BABIP": "0.267",
       "LOB%": "64.4%",
@@ -243,20 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "808952",
-    "swings": 606,
-    "whiffs": 136,
-    "contacts": 470,
-    "whiffPct": 22.4,
-    "contactPct": 77.6,
-    "games": 28,
-    "levels": [
-      "A+",
-      "AA",
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jack-Seppings",

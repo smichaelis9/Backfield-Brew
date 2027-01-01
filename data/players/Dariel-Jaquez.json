@@ -3,7 +3,7 @@
   "name": "Dariel Jaquez",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Dariel-Jaquez",
     "MLBAM ID": "821250",
@@ -231,7 +231,7 @@
       "BB%": "28.20%",
       "K-BB %": "-10.30%",
       "SwStr %": "9.50%",
-      "Whiff%": "21.4%",
+      "Whiff%": "34.0%",
       "WHIP": "2.55",
       "BABIP": "0.351",
       "LOB%": "57.2%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "821250",
-    "swings": 14,
-    "whiffs": 3,
-    "contacts": 11,
-    "whiffPct": 21.4,
-    "contactPct": 78.6,
-    "games": 1,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Dariel-Jaquez",

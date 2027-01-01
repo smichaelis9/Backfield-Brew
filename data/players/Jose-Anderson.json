@@ -3,7 +3,7 @@
   "name": "José Anderson",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jose-Anderson",
     "MLBAM ID": "821262",
@@ -212,7 +212,7 @@
       "K%": "40.1%",
       "BB%": "10.5%",
       "SwStr %": "17.7%",
-      "Whiff%": "39.1%",
+      "Whiff%": "40.2%",
       "Pull %": "46.3%",
       "Cent %": "29.6%",
       "Oppo %": "24.1%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "821262",
-    "swings": 857,
-    "whiffs": 335,
-    "contacts": 522,
-    "whiffPct": 39.1,
-    "contactPct": 60.9,
-    "games": 103,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jose-Anderson",

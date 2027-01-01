@@ -3,7 +3,7 @@
   "name": "Travis Smith",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Travis-Smith",
     "MLBAM ID": "695605",
@@ -231,7 +231,7 @@
       "BB%": "13.50%",
       "K-BB %": "2.00%",
       "SwStr %": "9.10%",
-      "Whiff%": "19.7%",
+      "Whiff%": "24.0%",
       "WHIP": "1.77",
       "BABIP": "0.293",
       "LOB%": "62.4%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "695605",
-    "swings": 619,
-    "whiffs": 122,
-    "contacts": 497,
-    "whiffPct": 19.7,
-    "contactPct": 80.3,
-    "games": 25,
-    "levels": [
-      "A+",
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Travis-Smith",

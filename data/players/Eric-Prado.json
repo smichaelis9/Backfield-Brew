@@ -3,7 +3,7 @@
   "name": "Eric Prado",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Eric-Prado",
     "MLBAM ID": "808260",
@@ -231,7 +231,7 @@
       "BB%": "16.70%",
       "K-BB %": "4.70%",
       "SwStr %": "14.20%",
-      "Whiff%": "31.3%",
+      "Whiff%": "38.3%",
       "WHIP": "1.87",
       "BABIP": "0.323",
       "LOB%": "58.5%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "808260",
-    "swings": 418,
-    "whiffs": 131,
-    "contacts": 287,
-    "whiffPct": 31.3,
-    "contactPct": 68.7,
-    "games": 25,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Eric-Prado",

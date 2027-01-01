@@ -3,7 +3,7 @@
   "name": "Rylan Mills",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Rylan-Mills",
     "MLBAM ID": "836079",
@@ -212,7 +212,7 @@
       "K%": "33.9%",
       "BB%": "16.1%",
       "SwStr %": "16.5%",
-      "Whiff%": "38.9%",
+      "Whiff%": "23.7%",
       "Pull %": "50.7%",
       "Cent %": "26.1%",
       "Oppo %": "23.1%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "836079",
-    "swings": 470,
-    "whiffs": 183,
-    "contacts": 287,
-    "whiffPct": 38.9,
-    "contactPct": 61.1,
-    "games": 61,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Rylan-Mills",

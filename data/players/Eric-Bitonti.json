@@ -3,7 +3,7 @@
   "name": "Eric Bitonti",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Eric-Bitonti",
     "MLBAM ID": "800724",
@@ -212,7 +212,7 @@
       "K%": "33.3%",
       "BB%": "15.9%",
       "SwStr %": "15.4%",
-      "Whiff%": "35.7%",
+      "Whiff%": "39.8%",
       "Pull %": "44.8%",
       "Cent %": "29.9%",
       "Oppo %": "25.3%",
@@ -226,19 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "800724",
-    "swings": 943,
-    "whiffs": 337,
-    "contacts": 606,
-    "whiffPct": 35.7,
-    "contactPct": 64.3,
-    "games": 117,
-    "levels": [
-      "A+",
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Eric-Bitonti",

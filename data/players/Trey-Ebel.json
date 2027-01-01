@@ -3,7 +3,7 @@
   "name": "Trey Ebel",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Trey-Ebel",
     "MLBAM ID": "821931",
@@ -212,7 +212,7 @@
       "K%": "22.0%",
       "BB%": "27.1%",
       "SwStr %": "7.4%",
-      "Whiff%": "23.9%",
+      "Whiff%": "",
       "Pull %": "53.6%",
       "Cent %": "17.9%",
       "Oppo %": "28.6%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "821931",
-    "swings": 67,
-    "whiffs": 16,
-    "contacts": 51,
-    "whiffPct": 23.9,
-    "contactPct": 76.1,
-    "games": 13,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Trey-Ebel",

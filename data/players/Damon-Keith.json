@@ -3,7 +3,7 @@
   "name": "Damon Keith",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Damon-Keith",
     "MLBAM ID": "701618",
@@ -212,7 +212,7 @@
       "K%": "28.6%",
       "BB%": "8.6%",
       "SwStr %": "15.6%",
-      "Whiff%": "31.0%",
+      "Whiff%": "35.6%",
       "Pull %": "43.0%",
       "Cent %": "27.8%",
       "Oppo %": "29.1%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "701618",
-    "swings": 445,
-    "whiffs": 138,
-    "contacts": 307,
-    "whiffPct": 31,
-    "contactPct": 69,
-    "games": 59,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Damon-Keith",

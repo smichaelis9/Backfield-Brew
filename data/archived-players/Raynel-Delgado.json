@@ -3,7 +3,7 @@
   "name": "Raynel Delgado",
   "archived": true,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Raynel-Delgado",
     "MLBAM ID": "669384",
@@ -210,7 +210,7 @@
       "K%": "",
       "BB%": "",
       "SwStr %": "",
-      "Whiff%": "27.4%",
+      "Whiff%": "",
       "Pull %": "",
       "Cent %": "",
       "Oppo %": "",
@@ -224,18 +224,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "669384",
-    "swings": 84,
-    "whiffs": 23,
-    "contacts": 61,
-    "whiffPct": 27.4,
-    "contactPct": 72.6,
-    "games": 13,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Raynel-Delgado",

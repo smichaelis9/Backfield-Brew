@@ -3,7 +3,7 @@
   "name": "Tyler Renz",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Tyler-Renz",
     "MLBAM ID": "815868",
@@ -231,7 +231,7 @@
       "BB%": "14.10%",
       "K-BB %": "6.30%",
       "SwStr %": "9.50%",
-      "Whiff%": "21.8%",
+      "Whiff%": "26.9%",
       "WHIP": "1.42",
       "BABIP": "0.256",
       "LOB%": "66.1%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "815868",
-    "swings": 730,
-    "whiffs": 159,
-    "contacts": 571,
-    "whiffPct": 21.8,
-    "contactPct": 78.2,
-    "games": 25,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Tyler-Renz",

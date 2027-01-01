@@ -3,7 +3,7 @@
   "name": "Frank Cairone",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Frank-Cairone",
     "MLBAM ID": "827980",
@@ -231,7 +231,7 @@
       "BB%": "25.00%",
       "K-BB %": "2.50%",
       "SwStr %": "13.00%",
-      "Whiff%": "36.8%",
+      "Whiff%": "47.1%",
       "WHIP": "2.00",
       "BABIP": "0.250",
       "LOB%": "47.1%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "827980",
-    "swings": 19,
-    "whiffs": 7,
-    "contacts": 12,
-    "whiffPct": 36.8,
-    "contactPct": 63.2,
-    "games": 1,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Frank-Cairone",

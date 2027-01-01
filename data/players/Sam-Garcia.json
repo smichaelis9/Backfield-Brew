@@ -3,7 +3,7 @@
   "name": "Sam Garcia",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Sam-Garcia",
     "MLBAM ID": "822760",
@@ -231,7 +231,7 @@
       "BB%": "13.30%",
       "K-BB %": "16.20%",
       "SwStr %": "12.70%",
-      "Whiff%": "30.5%",
+      "Whiff%": "34.1%",
       "WHIP": "1.47",
       "BABIP": "0.341",
       "LOB%": "60.8%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "822760",
-    "swings": 298,
-    "whiffs": 91,
-    "contacts": 207,
-    "whiffPct": 30.5,
-    "contactPct": 69.5,
-    "games": 27,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Sam-Garcia",

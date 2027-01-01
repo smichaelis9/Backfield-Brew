@@ -3,7 +3,7 @@
   "name": "Thomas Conrad",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Thomas-Conrad",
     "MLBAM ID": "835213",
@@ -231,7 +231,7 @@
       "BB%": "14.80%",
       "K-BB %": "4.50%",
       "SwStr %": "12.20%",
-      "Whiff%": "27.1%",
+      "Whiff%": "36.5%",
       "WHIP": "1.54",
       "BABIP": "0.291",
       "LOB%": "70.7%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "835213",
-    "swings": 409,
-    "whiffs": 111,
-    "contacts": 298,
-    "whiffPct": 27.1,
-    "contactPct": 72.9,
-    "games": 26,
-    "levels": [
-      "A",
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Thomas-Conrad",

@@ -3,7 +3,7 @@
   "name": "Logan Henderson",
   "archived": true,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Logan-Henderson",
     "MLBAM ID": "701656",
@@ -229,7 +229,7 @@
       "BB%": "11.20%",
       "K-BB %": "26.50%",
       "SwStr %": "12.30%",
-      "Whiff%": "27.3%",
+      "Whiff%": "30.5%",
       "WHIP": "1.13",
       "BABIP": "0.320",
       "LOB%": "85.2%",
@@ -241,18 +241,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "701656",
-    "swings": 187,
-    "whiffs": 51,
-    "contacts": 136,
-    "whiffPct": 27.3,
-    "contactPct": 72.7,
-    "games": 7,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Logan-Henderson",

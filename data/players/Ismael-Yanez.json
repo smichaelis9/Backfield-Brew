@@ -3,7 +3,7 @@
   "name": "Ismael Yanez",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Ismael-Yanez",
     "MLBAM ID": "808254",
@@ -231,7 +231,7 @@
       "BB%": "24.30%",
       "K-BB %": "-1.30%",
       "SwStr %": "11.20%",
-      "Whiff%": "24.6%",
+      "Whiff%": "38.9%",
       "WHIP": "2.42",
       "BABIP": "0.400",
       "LOB%": "67.8%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "808254",
-    "swings": 203,
-    "whiffs": 50,
-    "contacts": 153,
-    "whiffPct": 24.6,
-    "contactPct": 75.4,
-    "games": 19,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Ismael-Yanez",

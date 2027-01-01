@@ -3,7 +3,7 @@
   "name": "Josh Adamczewski",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Josh-Adamczewski",
     "MLBAM ID": "815304",
@@ -212,7 +212,7 @@
       "K%": "19.2%",
       "BB%": "15.8%",
       "SwStr %": "11.3%",
-      "Whiff%": "25.0%",
+      "Whiff%": "26.2%",
       "Pull %": "47.9%",
       "Cent %": "24.0%",
       "Oppo %": "28.1%",
@@ -226,19 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "815304",
-    "swings": 936,
-    "whiffs": 234,
-    "contacts": 702,
-    "whiffPct": 25,
-    "contactPct": 75,
-    "games": 114,
-    "levels": [
-      "A+",
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Josh-Adamczewski",

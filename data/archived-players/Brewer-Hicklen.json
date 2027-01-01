@@ -3,7 +3,7 @@
   "name": "Brewer Hicklen",
   "archived": true,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Brewer-Hicklen",
     "MLBAM ID": "676551",
@@ -210,7 +210,7 @@
       "K%": "",
       "BB%": "",
       "SwStr %": "",
-      "Whiff%": "28.7%",
+      "Whiff%": "",
       "Pull %": "",
       "Cent %": "",
       "Oppo %": "",
@@ -224,18 +224,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "676551",
-    "swings": 129,
-    "whiffs": 37,
-    "contacts": 92,
-    "whiffPct": 28.7,
-    "contactPct": 71.3,
-    "games": 17,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Brewer-Hicklen",

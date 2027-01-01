@@ -3,7 +3,7 @@
   "name": "Ma'Kale Holden",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Ma'Kale-Holden",
     "MLBAM ID": "829204",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "829204",
-    "swings": 26,
-    "whiffs": 9,
-    "contacts": 17,
-    "whiffPct": 34.6,
-    "contactPct": 65.4,
-    "games": 1,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Ma'Kale-Holden",

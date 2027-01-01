@@ -3,7 +3,7 @@
   "name": "David García",
   "archived": true,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "David-Garcia",
     "MLBAM ID": "671272",
@@ -210,7 +210,7 @@
       "K%": "25.9%",
       "BB%": "9.2%",
       "SwStr %": "13.5%",
-      "Whiff%": "27.2%",
+      "Whiff%": "29.2%",
       "Pull %": "38.9%",
       "Cent %": "23.9%",
       "Oppo %": "37.2%",
@@ -224,19 +224,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "671272",
-    "swings": 327,
-    "whiffs": 89,
-    "contacts": 238,
-    "whiffPct": 27.2,
-    "contactPct": 72.8,
-    "games": 47,
-    "levels": [
-      "A+",
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "David-Garcia",

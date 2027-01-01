@@ -3,7 +3,7 @@
   "name": "Kyle Jones",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Kyle-Jones",
     "MLBAM ID": "812807",
@@ -212,7 +212,7 @@
       "K%": "19.0%",
       "BB%": "10.5%",
       "SwStr %": "7.3%",
-      "Whiff%": "16.6%",
+      "Whiff%": "",
       "Pull %": "34.8%",
       "Cent %": "30.4%",
       "Oppo %": "34.8%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "812807",
-    "swings": 163,
-    "whiffs": 27,
-    "contacts": 136,
-    "whiffPct": 16.6,
-    "contactPct": 83.4,
-    "games": 23,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Kyle-Jones",

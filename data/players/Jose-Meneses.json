@@ -3,7 +3,7 @@
   "name": "Jose Meneses",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jose-Meneses",
     "MLBAM ID": "800427",
@@ -231,7 +231,7 @@
       "BB%": "11.80%",
       "K-BB %": "19.70%",
       "SwStr %": "11.10%",
-      "Whiff%": "24.5%",
+      "Whiff%": "27.2%",
       "WHIP": "1.04",
       "BABIP": "0.250",
       "LOB%": "68.7%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "800427",
-    "swings": 421,
-    "whiffs": 103,
-    "contacts": 318,
-    "whiffPct": 24.5,
-    "contactPct": 75.5,
-    "games": 37,
-    "levels": [
-      "A",
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jose-Meneses",

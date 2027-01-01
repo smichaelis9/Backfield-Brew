@@ -3,7 +3,7 @@
   "name": "Filippo Di Turi",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Filippo-Di-Turi",
     "MLBAM ID": "806995",
@@ -212,7 +212,7 @@
       "K%": "21.8%",
       "BB%": "19.0%",
       "SwStr %": "13.5%",
-      "Whiff%": "29.5%",
+      "Whiff%": "33.8%",
       "Pull %": "47.8%",
       "Cent %": "24.3%",
       "Oppo %": "27.9%",
@@ -226,19 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "806995",
-    "swings": 794,
-    "whiffs": 234,
-    "contacts": 560,
-    "whiffPct": 29.5,
-    "contactPct": 70.5,
-    "games": 106,
-    "levels": [
-      "A",
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Filippo-Di-Turi",

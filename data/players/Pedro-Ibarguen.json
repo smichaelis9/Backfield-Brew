@@ -3,7 +3,7 @@
   "name": "Pedro Ibarguen",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Pedro-Ibarguen",
     "MLBAM ID": "808338",
@@ -212,7 +212,7 @@
       "K%": "23.0%",
       "BB%": "15.2%",
       "SwStr %": "12.7%",
-      "Whiff%": "28.7%",
+      "Whiff%": "29.5%",
       "Pull %": "45.5%",
       "Cent %": "19.7%",
       "Oppo %": "34.8%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "808338",
-    "swings": 567,
-    "whiffs": 163,
-    "contacts": 404,
-    "whiffPct": 28.7,
-    "contactPct": 71.3,
-    "games": 83,
-    "levels": [
-      "A"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Pedro-Ibarguen",

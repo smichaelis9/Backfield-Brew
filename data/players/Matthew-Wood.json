@@ -3,7 +3,7 @@
   "name": "Matthew Wood",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Matthew-Wood",
     "MLBAM ID": "687783",
@@ -212,7 +212,7 @@
       "K%": "13.5%",
       "BB%": "18.4%",
       "SwStr %": "6.1%",
-      "Whiff%": "15.6%",
+      "Whiff%": "14.9%",
       "Pull %": "42.4%",
       "Cent %": "24.3%",
       "Oppo %": "33.3%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "687783",
-    "swings": 623,
-    "whiffs": 97,
-    "contacts": 526,
-    "whiffPct": 15.6,
-    "contactPct": 84.4,
-    "games": 95,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Matthew-Wood",

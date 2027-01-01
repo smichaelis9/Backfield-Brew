@@ -3,7 +3,7 @@
   "name": "Jarrette Bonet",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jarrette-Bonet",
     "MLBAM ID": "806426",
@@ -231,7 +231,7 @@
       "BB%": "11.50%",
       "K-BB %": "9.50%",
       "SwStr %": "10.10%",
-      "Whiff%": "21.9%",
+      "Whiff%": "26.9%",
       "WHIP": "1.38",
       "BABIP": "0.287",
       "LOB%": "66.3%",
@@ -243,19 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "806426",
-    "swings": 917,
-    "whiffs": 201,
-    "contacts": 716,
-    "whiffPct": 21.9,
-    "contactPct": 78.1,
-    "games": 26,
-    "levels": [
-      "A",
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jarrette-Bonet",

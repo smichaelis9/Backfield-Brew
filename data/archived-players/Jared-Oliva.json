@@ -3,7 +3,7 @@
   "name": "Jared Oliva",
   "archived": true,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jared-Oliva",
     "MLBAM ID": "666931",
@@ -210,7 +210,7 @@
       "K%": "",
       "BB%": "",
       "SwStr %": "",
-      "Whiff%": "14.3%",
+      "Whiff%": "",
       "Pull %": "",
       "Cent %": "",
       "Oppo %": "",
@@ -224,18 +224,7 @@
       "Archived?": "yes"
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "666931",
-    "swings": 14,
-    "whiffs": 2,
-    "contacts": 12,
-    "whiffPct": 14.3,
-    "contactPct": 85.7,
-    "games": 2,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jared-Oliva",

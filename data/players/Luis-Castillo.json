@@ -3,7 +3,7 @@
   "name": "Luis Castillo",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Luis-Castillo",
     "MLBAM ID": "699127",
@@ -212,7 +212,7 @@
       "K%": "23.6%",
       "BB%": "14.5%",
       "SwStr %": "10.6%",
-      "Whiff%": "27.4%",
+      "Whiff%": "29.6%",
       "Pull %": "47.0%",
       "Cent %": "20.4%",
       "Oppo %": "32.6%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "699127",
-    "swings": 700,
-    "whiffs": 192,
-    "contacts": 508,
-    "whiffPct": 27.4,
-    "contactPct": 72.6,
-    "games": 108,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Luis-Castillo",

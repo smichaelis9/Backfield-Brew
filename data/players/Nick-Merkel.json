@@ -3,7 +3,7 @@
   "name": "Nick Merkel",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Nick-Merkel",
     "MLBAM ID": "806581",
@@ -231,7 +231,7 @@
       "BB%": "9.20%",
       "K-BB %": "12.80%",
       "SwStr %": "11.30%",
-      "Whiff%": "24.1%",
+      "Whiff%": "25.7%",
       "WHIP": "1.42",
       "BABIP": "0.324",
       "LOB%": "57.9%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "806581",
-    "swings": 187,
-    "whiffs": 45,
-    "contacts": 142,
-    "whiffPct": 24.1,
-    "contactPct": 75.9,
-    "games": 20,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Nick-Merkel",

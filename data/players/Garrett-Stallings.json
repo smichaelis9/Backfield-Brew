@@ -3,7 +3,7 @@
   "name": "Garrett Stallings",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Garrett-Stallings",
     "MLBAM ID": "668831",
@@ -231,7 +231,7 @@
       "BB%": "7.90%",
       "K-BB %": "14.10%",
       "SwStr %": "11.50%",
-      "Whiff%": "24.3%",
+      "Whiff%": "26.0%",
       "WHIP": "1.35",
       "BABIP": "0.321",
       "LOB%": "71.0%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "668831",
-    "swings": 654,
-    "whiffs": 159,
-    "contacts": 495,
-    "whiffPct": 24.3,
-    "contactPct": 75.7,
-    "games": 26,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Garrett-Stallings",

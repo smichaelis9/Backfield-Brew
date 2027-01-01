@@ -3,7 +3,7 @@
   "name": "Bjorn Johnson",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Bjorn-Johnson",
     "MLBAM ID": "807723",
@@ -231,7 +231,7 @@
       "BB%": "14.20%",
       "K-BB %": "9.90%",
       "SwStr %": "10.00%",
-      "Whiff%": "24.4%",
+      "Whiff%": "24.1%",
       "WHIP": "1.74",
       "BABIP": "0.375",
       "LOB%": "62.9%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "807723",
-    "swings": 262,
-    "whiffs": 64,
-    "contacts": 198,
-    "whiffPct": 24.4,
-    "contactPct": 75.6,
-    "games": 24,
-    "levels": [
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Bjorn-Johnson",

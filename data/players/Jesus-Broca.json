@@ -3,7 +3,7 @@
   "name": "Jesús Broca",
   "archived": false,
   "playerType": "Pitcher",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Jesus-Broca",
     "MLBAM ID": "695871",
@@ -231,7 +231,7 @@
       "BB%": "11.60%",
       "K-BB %": "9.30%",
       "SwStr %": "11.70%",
-      "Whiff%": "25.1%",
+      "Whiff%": "27.5%",
       "WHIP": "1.66",
       "BABIP": "0.335",
       "LOB%": "58.3%",
@@ -243,18 +243,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "695871",
-    "swings": 486,
-    "whiffs": 122,
-    "contacts": 364,
-    "whiffPct": 25.1,
-    "contactPct": 74.9,
-    "games": 38,
-    "levels": [
-      "AA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Jesus-Broca",

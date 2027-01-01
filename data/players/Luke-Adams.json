@@ -3,7 +3,7 @@
   "name": "Luke Adams",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Luke-Adams",
     "MLBAM ID": "702726",
@@ -212,7 +212,7 @@
       "K%": "14.2%",
       "BB%": "14.2%",
       "SwStr %": "7.1%",
-      "Whiff%": "19.2%",
+      "Whiff%": "40.0%",
       "Pull %": "47.6%",
       "Cent %": "27.3%",
       "Oppo %": "25.1%",
@@ -226,18 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "702726",
-    "swings": 386,
-    "whiffs": 74,
-    "contacts": 312,
-    "whiffPct": 19.2,
-    "contactPct": 80.8,
-    "games": 65,
-    "levels": [
-      "AAA"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Luke-Adams",

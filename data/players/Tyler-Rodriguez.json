@@ -3,7 +3,7 @@
   "name": "Tyler Rodriguez",
   "archived": false,
   "playerType": "Hitter",
-  "generatedAt": "2027-01-01T17:12:35.054Z",
+  "generatedAt": "2027-01-01T22:47:03.158Z",
   "bio": {
     "Player-ID": "Tyler-Rodriguez",
     "MLBAM ID": "808291",
@@ -212,7 +212,7 @@
       "K%": "18.9%",
       "BB%": "18.2%",
       "SwStr %": "10.1%",
-      "Whiff%": "23.9%",
+      "Whiff%": "45.0%",
       "Pull %": "53.6%",
       "Cent %": "20.2%",
       "Oppo %": "26.2%",
@@ -226,19 +226,7 @@
       "Archived?": ""
     }
   },
-  "gamedayWhiff": {
-    "mlbamID": "808291",
-    "swings": 418,
-    "whiffs": 100,
-    "contacts": 318,
-    "whiffPct": 23.9,
-    "contactPct": 76.1,
-    "games": 66,
-    "levels": [
-      "A",
-      "A+"
-    ]
-  },
+  "gamedayWhiff": null,
   "videos": [
     {
       "Player-ID": "Tyler-Rodriguez",
